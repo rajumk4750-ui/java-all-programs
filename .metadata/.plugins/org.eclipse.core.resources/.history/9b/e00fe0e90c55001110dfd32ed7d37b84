@@ -1,0 +1,39 @@
+package alljavaprogram;
+
+class Student {
+
+    private String name;
+
+    // Constructor
+    Student(String name) {
+
+        this.name = name;
+    }
+
+    // Responsibility 1: Get Student Name
+    public String getName() {
+
+        return name;
+    }
+}
+
+class StudentPrinter {
+
+    // Responsibility 2: Print Student Details
+    public void print(Student s) {
+
+        System.out.println("Student Name: " + s.getName());
+    }
+}
+
+public class SRP {
+
+    public static void main(String[] args) {
+
+        Student s1 = new Student("Ram");
+
+        StudentPrinter sp = new StudentPrinter();
+
+        sp.print(s1);
+    }
+}

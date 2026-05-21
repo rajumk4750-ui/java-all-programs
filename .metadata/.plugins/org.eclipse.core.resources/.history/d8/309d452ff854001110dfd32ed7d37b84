@@ -1,0 +1,10 @@
+package alljavaprogram;
+
+public class Ep4cmd {
+	public static void main(String[] args) {
+	        System.out.println("hello");
+	        System.out.println("ashok");
+	    }
+	}
+
+}

@@ -1,0 +1,31 @@
+package alljavaprogram;
+
+class thisvariable {
+
+    private String name;
+    private int age;
+
+    // Constructor using this keyword
+    thisvariable(String name, int age) {
+
+        this.name = name;
+        this.age = age;
+    }
+
+    // Display Method
+    public void display() {
+
+        System.out.println("Name = " + name);
+        System.out.println("Age = " + age);
+    }
+}
+
+public class ThisVar {
+
+    public static void main(String[] args) {
+
+        thisvariable s1 = new thisvariable("Ram", 20);
+
+        s1.display();
+    }
+}
